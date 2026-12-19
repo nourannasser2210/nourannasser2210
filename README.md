@@ -14,6 +14,7 @@
 ---
 
 <table><tr><td width="68%" valign="middle">
+  
 ## 01 / ABOUT ME
 
 Hey! I’m **Nouran Nasser**, a Computer Science student at the **Egyptian Chinese University** with a growing focus on **Applied AI, Machine Learning, and Data Engineering**.
@@ -60,23 +61,27 @@ I like taking ideas from raw data to useful outcomes: exploring datasets, prepar
 
 <table>
 <tr><td width="50%" valign="top">
+  
 ### 💹 [QUANTRA — Stock Intelligence](https://github.com/nourannasser2210/quantra-stock-intelligence)
 An individual financial-data project exploring stock-market analysis and LSTM-based forecasting in an interactive application.
 
 `Python` `LSTM` `Machine Learning` `Streamlit`
 </td><td width="50%" valign="top">
+  
 ### 🏗️ [Meridian Axiom — Data Platform](https://github.com/Karim-Mohamed-Elsayed/Stock-Market)
 Collaborative data engineering platform with a layered architecture. My contribution focused on the **Gold Layer** and part of the **Machine Learning** work.
 
 `Data Engineering` `SQL` `Python` `Machine Learning`
 </td></tr>
 <tr><td width="50%" valign="top">
+  
 ### 💬 [EmotiSense — Text Emotion Classification](https://github.com/nourannasser2210/emotion-classification-nlp)
 Individual NLP project applying deep learning to classify emotions expressed in text.
 
 `Python` `NLP` `BiLSTM` `Deep Learning`
 <br/><a href="https://huggingface.co/spaces/nourannasser22/emotion-detector-nlp"><img src="https://img.shields.io/badge/LIVE%20DEMO-E9B8CE?style=for-the-badge&logo=huggingface&logoColor=5F5360" /></a>
 </td><td width="50%" valign="top">
+  
 ### 😊 [Emotion AI Dashboard](https://github.com/nourannasser2210/emotion-ai-dashboard)
 Individual computer-vision project for facial emotion recognition through an interactive dashboard.
 
@@ -84,11 +89,13 @@ Individual computer-vision project for facial emotion recognition through an int
 <br/><a href="https://huggingface.co/spaces/nourannasser22/emotion-ai-dashboard"><img src="https://img.shields.io/badge/LIVE%20DEMO-E9B8CE?style=for-the-badge&logo=huggingface&logoColor=5F5360" /></a>
 </td></tr>
 <tr><td width="50%" valign="top">
+  
 ### 📈 [S&P 500 Data Analysis](https://github.com/nourannasser2210/SP500-Data-Analysis)
 Individual project focused on exploring, analyzing, and visualizing S&P 500 market data.
 
 `Python` `Pandas` `EDA` `Visualization`
 </td><td width="50%" valign="top">
+  
 ### 🍓 [YumJar — Recipe Discovery App](https://github.com/nourannasser2210/YumJar)
 Flutter mobile app for recipe discovery, favorites, meal planning, and cooking support.
 
@@ -121,6 +128,7 @@ Flutter mobile app for recipe discovery, favorites, meal planning, and cooking s
 ---
 
 <div align="center">
+  
 ## 06 / GITHUB INSIGHTS
 
 <!-- GitHub Readme Stats cache is set to 6 hours (21,600 seconds). -->
