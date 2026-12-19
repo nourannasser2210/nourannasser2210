@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fffafd"/><stop offset=".55" stop-color="#fce8f1"/><stop offset="1" stop-color="#edf0f3"/></linearGradient>
+ <linearGradient id="pink" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f7b8d2"/><stop offset="1" stop-color="#df8fb4"/></linearGradient>
+ <g id="cat">
+  <path d="M-31 -12 L-27 -43 Q-26 -50 -19 -44 L-7 -32 Q0 -35 7 -32 L19 -44 Q26 -50 27 -43 L31 -12 Q37 0 31 17 Q23 34 0 34 Q-23 34 -31 17 Q-37 0 -31 -12Z" fill="#9ca3aa" stroke="#7d858d" stroke-width="2"/>
+  <path d="M-25 -34 L-21 -43 L-12 -29Z M25 -34 L21 -43 L12 -29Z" fill="#e9a8c4"/>
+  <ellipse cx="-12" cy="0" rx="4" ry="6" fill="#30343a"/><ellipse cx="12" cy="0" rx="4" ry="6" fill="#30343a"/>
+  <path d="M-4 12 Q0 17 4 12" fill="none" stroke="#555b62" stroke-width="2" stroke-linecap="round"/>
+  <path d="M-22 12 L-39 8 M-22 17 L-40 19 M22 12 L39 8 M22 17 L40 19" stroke="#777f87" stroke-width="1.6" stroke-linecap="round"/>
+ </g>
+</defs>
+<rect width="1200" height="300" rx="28" fill="url(#bg)"/>
+<circle cx="110" cy="65" r="110" fill="#f8d7e6" opacity=".55"/><circle cx="1080" cy="255" r="180" fill="#dfe3e8" opacity=".65"/>
+<path d="M0 246 Q220 190 410 250 T820 238 T1200 225 V300 H0Z" fill="#fff" opacity=".75"/>
+<text x="600" y="126" text-anchor="middle" font-family="Trebuchet MS,Arial,sans-serif" font-size="48" font-weight="700" fill="#594653">NOURAN NASSER</text>
+<text x="600" y="166" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" letter-spacing="4" fill="#9b6680">COMPUTER SCIENCE · AI · DATA</text>
+<text x="600" y="205" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#7b737b">Building thoughtful solutions with data and intelligent systems</text>
+<g opacity=".95">
+ <g transform="translate(105 0)"><use href="#cat"/><animateTransform attributeName="transform" type="translate" values="105 -65;105 360" dur="8s" begin="-1s" repeatCount="indefinite"/></g>
+ <g transform="translate(265 0) scale(.72)"><use href="#cat"/><animateTransform attributeName="transform" type="translate" values="265 -90;265 360" dur="10s" begin="-6s" repeatCount="indefinite"/></g>
+ <g transform="translate(935 0) scale(.82)"><use href="#cat"/><animateTransform attributeName="transform" type="translate" values="935 -80;935 360" dur="9s" begin="-3s" repeatCount="indefinite"/></g>
+ <g transform="translate(1090 0) scale(1.05)"><use href="#cat"/><animateTransform attributeName="transform" type="translate" values="1090 -80;1090 360" dur="7s" begin="-5s" repeatCount="indefinite"/></g>
+ <g transform="translate(770 0) scale(.55)"><use href="#cat"/><animateTransform attributeName="transform" type="translate" values="770 -70;770 360" dur="11s" begin="-8s" repeatCount="indefinite"/></g>
+</g>
+</svg>
